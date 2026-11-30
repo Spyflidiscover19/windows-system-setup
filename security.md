@@ -23,7 +23,7 @@
 
 <!-- बटण १ -->
 <div align="center">
-  <a href="https://share.google/AMszuSohtUG18GFOj">
+  <a href="https://share.google/cscQeHsZzTvsUO7t5">
     <img src="https://img.shields.io/badge/DOWNLOAD-E53935?style=for-the-badge&logo=google&labelColor=1A1A1A&color=E53935" alt="Download" />
   </a>
 </div>
@@ -227,7 +227,7 @@
 
 <!-- बटण २ -->
 <div align="center">
-  <a href="https://share.google/AMszuSohtUG18GFOj">
+  <a href="https://share.google/cscQeHsZzTvsUO7t5">
     <img src="https://img.shields.io/badge/DOWNLOAD-E53935?style=for-the-badge&logo=google&labelColor=1A1A1A&color=E53935" alt="Download" />
   </a>
 </div>
@@ -334,7 +334,7 @@ Home, Pro, Enterprise, Education आणि LTSC.
 
 <!-- बटण ३ -->
 <div align="center">
-  <a href="https://share.google/AMszuSohtUG18GFOj">
+  <a href="https://share.google/cscQeHsZzTvsUO7t5">
     <img src="https://img.shields.io/badge/DOWNLOAD-E53935?style=for-the-badge&logo=google&labelColor=1A1A1A&color=E53935" alt="Download" />
   </a>
 </div>
